@@ -1,0 +1,17 @@
+{
+  "name": "rankforge-monorepo",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "backend",
+    "mobile",
+    "web-admin"
+  ],
+  "scripts": {
+    "dev:backend": "npm --workspace backend run dev",
+    "dev:mobile": "npm --workspace mobile run start",
+    "dev:web": "npm --workspace web-admin run dev",
+    "lint": "npm --workspace backend run lint && npm --workspace web-admin run lint"
+  }
+}
+
